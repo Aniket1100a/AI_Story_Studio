@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and generated assets
+logs/
+storage/*.db
+storage/*.db-wal
+storage/*.db-shm
+storage/*/story_*
